@@ -22,26 +22,34 @@
 ## Configuración básica
 
 -   `git config --global user.name "Tu Nombre"`
+![alt text](image-4.png)
 -   `git config --global user.email "tu@email.com"`
+![alt text](image-5.png)
 -   `git config --list`
+![alt text](image-6.png)
 
 ## Crear / inicializar repositorios
 
 -   `git init`
+![alt text](image-1.png)
 -   `git clone https://github.com/usuario/repositorio.git`
 -   `git clone git@github.com:usuario/repositorio.git`
 
 ## Estado / seguimiento
 
 -   `git status`
+![alt text](image-3.png)
+![alt text](image.png)
 -   `git add archivo.txt`
 -   `git add .`
+![alt text](image-2.png)
 -   `git restore archivo.txt`
 -   `git restore --staged archivo.txt`
 
 ## Commits
 
 -   `git commit -m "Mensaje del commit"`
+![alt text](image-7.png)
 -   `git commit -a -m "Commit de todos los archivos modificados (tracked)"`
 -   `git commit --amend -m "Mensaje corregido"`
 
